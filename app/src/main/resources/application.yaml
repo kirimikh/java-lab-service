@@ -2,6 +2,12 @@ spring:
   threads:
     virtual:
       enabled: true
+  datasource:
+    url: jdbc:mysql://localhost:3306/lab
+    username: root
+    password: root
+  flyway:
+    locations: classpath:db/migration
 lab:
   greeting:
     template: "Hello, %s!"
